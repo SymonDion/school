@@ -1,0 +1,109 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;font-family:sans-serif;}
+body{background:#0f0f0f;color:white;}
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:2rem;
+    background:rgba(17, 0, 16, 0.568);
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+}
+.logo{
+    font-size:22px;
+    color:#ff02f2;
+    font-weight:600;
+}
+.logo span{
+    padding: 0.5rem;
+    font-weight: 900;
+    color: rgb(253, 252, 252);
+}
+nav a{
+color:white;margin:0 10px;text-decoration:none;cursor:pointer;
+transition:0.3s;
+}
+nav a:hover{color:#ff2e93;}
+.hero{
+height:80vh;display:flex;flex-direction:column;
+justify-content:center;align-items:center;text-align:center;
+background:linear-gradient(135deg,#6d0177,#050505);
+animation:fade 2s ease;
+}
+.hero h1{font-size:45px;color:#ff2e93;}
+.btn{
+display:inline-block;margin-top:15px;
+padding:10px 20px;background:#ff2e93;
+border:none;color:white;border-radius:30px;
+cursor:pointer;text-decoration:none;
+transition:0.3s;
+}
+.btn:hover{background:white;color:black;}
+.controls{
+padding:40px;text-align:center;
+}
+.controls input{
+padding:10px;width:60%;max-width:400px;
+border-radius:30px;border:none;
+}
+.filters button{
+margin:10px;padding:8px 15px;
+background:#222;color:white;border:none;
+border-radius:20px;cursor:pointer;
+}
+.filters button:hover{background:#ff2e93;}
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;padding:50px;
+}
+.product{
+background:#1c1c1c;padding:15px;
+border-radius:15px;text-align:center;
+transition:0.4s;
+}
+.product:hover{transform:translateY(-10px);}
+.product img{width:100%;border-radius:10px;}
+.cart-sidebar{
+position:fixed;right:-400px;top:0;
+width:350px;height:100vh;
+background:#111;padding:20px;
+transition:0.4s;overflow-y:auto;
+}
+.cart-sidebar.active{right:0;}
+.close-btn{
+    background:red;
+    margin-top:10px;
+    padding: 0.5rem;
+    border: none;
+    border-radius: 5px;
+    color: white;
+}
+.close-btn:hover{
+    background:rgb(8, 0, 0);
+    margin-top:10px;
+    padding: 0.5rem;
+    border: none;
+    border-radius: 5px;
+    color: white;
+}
+.whatsapp-float{
+position:fixed;bottom:20px;right:20px;
+background:#25D366;padding:15px;
+border-radius:50%;color:white;text-decoration:none;
+}
+@keyframes fade{
+from{opacity:0;}to{opacity:1;}
+}
+@media(max-width:768px){
+.controls input{width:90%;}
+}
+footer{
+    text-align: center;
+    padding: 2rem;
+}
